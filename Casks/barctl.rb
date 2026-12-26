@@ -1,6 +1,6 @@
 cask "barctl" do
-  version "0.4.11"
-  sha256 "8e6dbf4f95808f32cb72f528aad0cffe91c31be68d23d75478eba4468f901247"
+  version "0.4.12"
+  sha256 "e827eea010c817020fbf43e4752d8bbb2eb3420988f24c92f60ec3fc9c4f9b9a"
 
   url "https://github.com/geekyharsh05/homebrew-tap/releases/download/barctl-v#{version}/BarCtl-#{version}-arm64-x86_64.dmg"
   name "BarCtl"
