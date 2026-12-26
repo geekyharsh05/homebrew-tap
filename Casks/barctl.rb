@@ -2,13 +2,12 @@ cask "barctl" do
   version "0.4.11"
   sha256 "8e6dbf4f95808f32cb72f528aad0cffe91c31be68d23d75478eba4468f901247"
 
-  url "https://github.com/geekyharsh05/homebrew-tap/releases/download/barctl-v#{version}/BarCtl-#{version}-arm64-x86_64.dmg",
-      verified: "github.com/geekyharsh05/homebrew-tap/"
+  url "https://github.com/geekyharsh05/homebrew-tap/releases/download/barctl-v#{version}/BarCtl-#{version}-arm64-x86_64.dmg"
   name "BarCtl"
   desc "Manage ports, Docker containers and SSH connections from the menu bar"
   homepage "https://barctl.geekyharsh.dev/"
 
-  depends_on macos: ">= 14.0"
+  depends_on macos: :sonoma
 
   app "BarCtl.app"
 
